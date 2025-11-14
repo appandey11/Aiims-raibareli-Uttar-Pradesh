@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>परिणाम - अखिल भारतीय आयुर्विज्ञान संस्थान, रायबरेली</title>
+    <style>
+        /* बेसिक, हेडर, और फॉर्म स्टाइलिंग */
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; margin: 0; background-color: #f0f2f5; color: #333; display: flex; flex-direction: column; min-height: 100vh; }
+        
+        .header {
+            background-color: #0a4a8e;
+            color: white;
+            padding: 15px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-bottom: 5px solid #f0ad4e;
+        }
+
+        .header-logo {
+            height: 90px; /* लोगो की ऊंचाई */
+            width: auto;  /* चौड़ाई अपने आप एडजस्ट हो जाएगी */
+            margin-right: 25px;
+            border-radius: 8px; /* इमेज को थोड़े गोल किनारे देने के लिए */
+        }
+
+        .header-text h1 {
+            margin: 0;
+            font-size: 2em;
+            font-weight: 600;
+        }
+
+        .header-text h2 {
+            margin: 5px 0 0;
+            font-size: 1.2em;
+            font-weight: 400;
+            opacity: 0.9;
+        }
+
+        .main-content { flex: 1; padding: 30px 15px; }
+        .container { max-width: 700px; margin: 0 auto; padding: 30px; background-color: white; border-radius: 8px; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); }
+        .container h3 { text-align: center; font-size: 1.8em; color: #0a4a8e; margin-top: 0; margin-bottom: 25px; border-bottom: 2px solid #eee; padding-bottom: 15px; }
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; margin-bottom: 8px; font-weight: 600; color: #555; }
+        .form-group input { width: 100%; padding: 12px; box-sizing: border-box; border: 1px solid #ccc; border-radius: 5px; font-size: 1em; }
+        .btn { background-color: #007bff; color: white; padding: 12px 20px; border: none; border-radius: 5px; cursor: pointer; font-size: 1.1em; font-weight: 600; width: 100%; transition: background-color 0.3s; }
+        .btn:hover { background-color: #0056b3; }
+        .footer { text-align: center; padding: 20px; background-color: #343a40; color: rgba(255, 255, 255, 0.7); }
+        .footer a {
+            color: #f0ad4e; /* Accent color for the link */
+            text-decoration: none;
+        }
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* --- नया प्रोफेशनल रिजल्ट कार्ड स्टाइल --- */
+        #result { margin-top: 30px; }
+        .result-card { border: 1px solid #ccc; border-radius: 8px; background-color: #fff; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        .result-card-header { padding: 15px 20px; background-color: #f7f7f7; border-bottom: 1px solid #ddd; border-radius: 8px 8px 0 0; }
+        .result-card-header h4 { margin: 0; font-size: 1.4em; color: #0a4a8e; }
+        .result-card-body { padding: 25px; }
+        .details-table { width: 100%; border-collapse: collapse; margin-bottom: 25px; }
+        .details-table td { padding: 14px 5px; border-bottom: 1px solid #f0f0f0; font-size: 1.1em; }
+        .details-table td:first-child { font-weight: 600; color: #444; width: 35%; }
+        .status-section { text-align: center; margin-top: 20px; }
+        .status-label { font-size: 1.1em; color: #555; margin-bottom: 10px; }
+        .status-accepted { display: inline-block; background-color: #28a745; color: white; padding: 12px 30px; border-radius: 5px; font-size: 1.5em; font-weight: bold; letter-spacing: 2px; }
+        .status-not-found { text-align: center; font-size: 1.3em; color: #dc3545; font-weight: bold; padding: 20px; }
+        .signature-section { margin-top: 40px; text-align: right; }
+        .print-section { text-align: center; margin-top: 20px; padding-top: 20px; border-top: 1px dashed #ccc; }
+        .print-btn { background-color: #6c757d; color: white; padding: 10px 25px; border: none; border-radius: 5px; cursor: pointer; font-size: 1em; }
+        .print-btn:hover { background-color: #5a6268; }
+        .result-card-footer { background-color: #f7f7f7; padding: 10px; text-align: center; font-size: 0.9em; color: #777; border-top: 1px solid #ddd; border-radius: 0 0 8px 8px; }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <!-- यहाँ इमेज का लिंक बदल दिया गया है -->
+        <img src="https://i.supaimg.com/a5a34b51-f1fe-4e5b-8ff3-48687de40988.jpg" alt="Institute Logo" class="header-logo">
+        <div class="header-text">
+            <h1>अखिल भारतीय आयुर्विज्ञान संस्थान, रायबरेली</h1>
+            <h2>All India Institute of Medical Sciences, Raebareli</h2>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <h3>उम्मीदवार परिणाम पोर्टल</h3>
+            <form id="resultForm">
+                <div class="form-group">
+                    <label for="rollNumber">रोल नंबर / आवेदन संख्या (Roll No. / Application No.)</label>
+                    <input type="text" id="rollNumber" placeholder="अपना रोल नंबर दर्ज करें" required>
+                </div>
+                <div class="form-group">
+                    <label for="name">उम्मीदवार का नाम (Candidate Name)</label>
+                    <input type="text" id="name" placeholder="अपना पूरा नाम दर्ज करें" required>
+                </div>
+                <div class="form-group">
+                    <label for="dob">जन्म तिथि (Date of Birth)</label>
+                    <input type="text" id="dob" placeholder="DD/MM/YYYY प्रारूप में" required>
+                </div>
+                <button type="submit" class="btn">परिणाम खोजें</button>
+            </form>
+            <div id="result" style="display: none;"></div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        © 2025 <a href="https://share.google/ObajEwG8abYi6SJEL">अखिल भारतीय आयुर्विज्ञान संस्थान, रायबरेली</a> | भारत सरकार
+    </footer>
+
+    <script>
+        // इस फंक्शन को HTML के बाहर रखना बेहतर होता है
+        function printResult() {
+            window.print();
+        }
+
+        document.getElementById('resultForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+
+            var nameInput = document.getElementById('name').value.trim();
+            var dobInput = document.getElementById('dob').value.trim();
+            var resultDiv = document.getElementById('result');
+
+            let resultHTML = '';
+
+            // केस-इन्सेंसिटिव मिलान
+            if (nameInput.toLowerCase() === 'indra kumar yadav' && dobInput === '28/12/1998') {
+                resultHTML = `
+                <div class="result-card">
+                    <div class="result-card-header"><h4>परिणाम पत्र / Result Card</h4></div>
+                    <div class="result-card-body">
+                        <table class="details-table">
+                            <tr>
+                                <td>उम्मीदवार का नाम:</td>
+                                <td><b>${nameInput}</b></td>
+                            </tr>
+                            <tr>
+                                <td>जन्म तिथि:</td>
+                                <td>${dobInput}</td>
+                            </tr>
+                            <tr>
+                                <td>चयनित पद:</td>
+                                <td><b>Lab Technician Grad 2</b></td>
+                            </tr>
+                        </table>
+                        
+                        <div class="status-section">
+                            <div class="status-label">आपकी उम्मीदवारी की स्थिति:</div>
+                            <div class="status-accepted">ACCEPTED</div>
+                        </div>
+
+                        <div class="signature-section">
+                            <p><strong>परीक्षा नियंत्रक</strong><br>एम्स, रायबरेली</p>
+                        </div>
+                        
+                        <div class="print-section">
+                            <button class="print-btn" onclick="printResult()">इस पेज को प्रिंट करें</button>
+                        </div>
+                    </div>
+                    <div class="result-card-footer">
+                        यह एक कंप्यूटर-जनरेटेड परिणाम है और इसे किसी हस्ताक्षर की आवश्यकता नहीं है।
+                    </div>
+                </div>
+                `;
+            } else {
+                resultHTML = `
+                <div class="result-card">
+                    <div class="result-card-header"><h4>परिणाम स्थिति</h4></div>
+                    <div class="result-card-body">
+                        <p class="status-not-found">दर्ज किया गया विवरण हमारे रिकॉर्ड से मेल नहीं खाता।</p>
+                    </div>
+                </div>
+                `;
+            }
+
+            resultDiv.innerHTML = resultHTML;
+            resultDiv.style.display = 'block';
+        });
+    </script>
+
+</body>
+</html>
